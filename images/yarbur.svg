@@ -1,0 +1,375 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1840" height="820" viewBox="40 0 1840 820" role="img" aria-labelledby="title desc">
+<title id="title">ЯРБУР 3.0 — схема русской и английской раскладок</title>
+<desc id="desc">ЯРБУР 3.0. Красный: 3-й и 4-й слои. Бирюзовый: CapsLock.</desc>
+<style>text{font-family:"DejaVu Sans","Segoe UI Symbol",sans-serif;font-weight:400} .symbol{font-family:"DejaVu Sans","Segoe UI Symbol",sans-serif}</style>
+<rect id="background" width="1920" height="820" fill="#F7F8FA" />
+<g id="heading" inkscape:groupmode="layer" inkscape:label="Заголовок">
+<text x="56.000" y="59.000" font-size="36" fill="#202A38" text-anchor="start" style="font-weight:600">ЯРБУР</text>
+<rect x="207.000" y="29.000" width="62.000" height="35.000" rx="8" fill="#EDF0F4" />
+<text x="238.000" y="54.000" font-size="21" fill="#202A38" text-anchor="middle" style="font-weight:600">3.0</text>
+<text x="56.000" y="94.000" font-size="20" fill="#768295" text-anchor="start">Русская + английская</text>
+<text x="1864.000" y="57.000" font-size="16" fill="#768295" text-anchor="end" style="font-weight:600">СЛЕВА — EN  /  СПРАВА — RU</text>
+<text x="1864.000" y="88.000" font-size="19" fill="#687385" text-anchor="end">Верхний знак — с Shift, нижний — без Shift</text>
+</g><g id="keyboard" inkscape:groupmode="layer" inkscape:label="Клавиатура">
+<g id="key-29-0-56" data-scancode="29">
+<rect x="56.000" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="68.000" y="204.000" font-size="21" fill="#687385" text-anchor="start">`</text>
+<text x="136.53300000000002" y="204.000" font-size="28" fill="#687385" text-anchor="end">ё</text>
+<text x="68.000" y="155.000" font-size="18" fill="#687385" text-anchor="start">~</text>
+<rect x="149.533" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="156.533" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁼</text>
+<text x="156.533" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₌</text>
+<text x="112.26650000000001" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">`</text><g transform="translate(112.26650000000001 162.0)" data-shift="1" data-diacritic="U+0300" aria-label="◌̀"><title>◌̀</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><path d="M -6 -28 L 0 -22" fill="none" stroke="#C63248" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<g id="key-02-0-176" data-scancode="02">
+<rect x="176.533" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="188.533" y="204.000" font-size="21" fill="#687385" text-anchor="start">1</text>
+<text x="188.533" y="155.000" font-size="18" fill="#687385" text-anchor="start">!</text>
+<rect x="270.067" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="277.067" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">¹</text>
+<text x="277.067" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₁</text>
+<text x="232.7995" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">‽</text><text x="232.7995" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">¡</text></g>
+<g id="key-03-0-297" data-scancode="03">
+<rect x="297.067" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="309.067" y="204.000" font-size="21" fill="#687385" text-anchor="start">2</text>
+<text x="309.067" y="155.000" font-size="18" fill="#687385" text-anchor="start">@</text>
+<text x="377.600" y="155.000" font-size="18" fill="#687385" text-anchor="end" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">"</text>
+<rect x="390.600" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="397.600" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">²</text>
+<text x="397.600" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₂</text>
+<text x="353.3335" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">∀</text><text x="353.3335" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">½</text></g>
+<g id="key-04-0-417" data-scancode="04">
+<rect x="417.600" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="429.600" y="204.000" font-size="21" fill="#687385" text-anchor="start">3</text>
+<text x="429.600" y="155.000" font-size="18" fill="#687385" text-anchor="start">#</text>
+<text x="504.133" y="155.000" font-size="18" fill="#687385" text-anchor="end">№</text>
+<rect x="511.133" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="518.133" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">³</text>
+<text x="518.133" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₃</text>
+<text x="465.8665" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">∃</text><text x="465.8665" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">∄</text></g>
+<g id="key-05-0-538" data-scancode="05">
+<rect x="538.133" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="550.133" y="204.000" font-size="21" fill="#687385" text-anchor="start">4</text>
+<text x="550.133" y="155.000" font-size="18" fill="#687385" text-anchor="start">$</text>
+<text x="618.667" y="155.000" font-size="18" fill="#687385" text-anchor="end">;</text>
+<rect x="631.667" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="638.667" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁴</text>
+<text x="638.667" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₄</text>
+<text x="594.3995" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">$</text><text x="594.3995" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">§</text></g>
+<g id="key-06-0-658" data-scancode="06">
+<rect x="658.667" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="670.667" y="204.000" font-size="21" fill="#687385" text-anchor="start">5</text>
+<text x="670.667" y="155.000" font-size="18" fill="#687385" text-anchor="start">%</text>
+<rect x="752.200" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="759.200" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁵</text>
+<text x="759.200" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₅</text>
+<text x="714.9335" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">°</text><text x="714.9335" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">‰</text></g>
+<g id="key-07-0-779" data-scancode="07">
+<rect x="779.200" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="791.200" y="204.000" font-size="21" fill="#687385" text-anchor="start">6</text>
+<text x="791.200" y="155.000" font-size="18" fill="#687385" text-anchor="start">^</text>
+<text x="859.733" y="155.000" font-size="18" fill="#687385" text-anchor="end">:</text>
+<rect x="872.733" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="879.733" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁶</text>
+<text x="879.733" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₆</text>
+<g transform="translate(835.4665 162.0)" data-shift="1" data-diacritic="U+0302" aria-label="◌̂"><title>◌̂</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><path d="M -5 -22 L 0 -28 L 5 -22" fill="none" stroke="#C63248" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<g id="key-08-0-899" data-scancode="08">
+<rect x="899.733" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="911.733" y="204.000" font-size="21" fill="#687385" text-anchor="start">7</text>
+<text x="911.733" y="155.000" font-size="18" fill="#687385" text-anchor="start">&amp;</text>
+<text x="980.267" y="155.000" font-size="18" fill="#687385" text-anchor="end">?</text>
+<rect x="993.267" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="1000.267" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁷</text>
+<text x="1000.267" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₇</text>
+<text x="955.9994999999999" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">¿</text></g>
+<g id="key-09-0-1020" data-scancode="09">
+<rect x="1020.267" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1032.267" y="204.000" font-size="21" fill="#687385" text-anchor="start">8</text>
+<text x="1032.267" y="155.000" font-size="18" fill="#687385" text-anchor="start">*</text>
+<rect x="1113.800" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="1120.800" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁸</text>
+<text x="1120.800" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₈</text>
+<text x="1076.5335" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">∞</text></g>
+<g id="key-0a-0-1140" data-scancode="0a">
+<rect x="1140.800" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1152.800" y="204.000" font-size="21" fill="#687385" text-anchor="start">9</text>
+<text x="1152.800" y="155.000" font-size="18" fill="#687385" text-anchor="start">(</text>
+<rect x="1234.333" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="1241.333" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁹</text>
+<text x="1241.333" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₉</text>
+<text x="1197.0665" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">[</text><text x="1197.0665" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">{</text></g>
+<g id="key-0b-0-1261" data-scancode="0b">
+<rect x="1261.333" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1273.333" y="204.000" font-size="21" fill="#687385" text-anchor="start">0</text>
+<text x="1273.333" y="155.000" font-size="18" fill="#687385" text-anchor="start">)</text>
+<rect x="1354.867" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="1361.867" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁰</text>
+<text x="1361.867" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₀</text>
+<text x="1317.5995" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">]</text><text x="1317.5995" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">}</text></g>
+<g id="key-0c-0-1381" data-scancode="0c">
+<rect x="1381.867" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1393.867" y="204.000" font-size="21" fill="#687385" text-anchor="start">-</text>
+<text x="1393.867" y="155.000" font-size="18" fill="#687385" text-anchor="start">_</text>
+<rect x="1475.400" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="1482.400" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁻</text>
+<text x="1482.400" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₋</text>
+<text x="1438.1335" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">—</text><text x="1438.1335" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">–</text></g>
+<g id="key-0d-0-1502" data-scancode="0d">
+<rect x="1502.400" y="128.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1514.400" y="204.000" font-size="21" fill="#687385" text-anchor="start">=</text>
+<text x="1514.400" y="155.000" font-size="18" fill="#687385" text-anchor="start">+</text>
+<rect x="1595.933" y="136.000" width="14.000" height="76.000" rx="5" fill="#E7F4F1" />
+<text x="1602.933" y="170.000" font-size="28" fill="#087D70" text-anchor="middle">⁺</text>
+<text x="1602.933" y="196.000" font-size="28" fill="#087D70" text-anchor="middle">₊</text>
+<text x="1558.6665" y="202.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">≠</text><text x="1558.6665" y="162.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">±</text></g>
+<g id="key-Backspace-0-1622" data-scancode="">
+<rect x="1622.933" y="128.000" width="233.067" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1739.467" y="183.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Backspace</text>
+</g>
+<g id="key-Tab-1-56" data-scancode="">
+<rect x="56.000" y="228.000" width="172.800" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="142.400" y="283.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Tab</text>
+</g>
+<g id="key-10-1-236" data-scancode="10">
+<rect x="236.800" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="244.8" y="304.000" font-size="28" fill="#687385" text-anchor="start">q</text>
+<text x="341.333" y="304.000" font-size="28" fill="#687385" text-anchor="end">й</text>
+<text x="293.0665" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Segoe UI&quot;,&quot;Segoe UI Symbol&quot;,sans-serif">👍</text><g transform="translate(293.0665 262.0)" data-shift="1" data-diacritic="U+0306" aria-label="◌̆"><title>◌̆</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><path d="M -5 -27 Q 0 -18 5 -27" fill="none" stroke="#C63248" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<g id="key-11-1-357" data-scancode="11">
+<rect x="357.333" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="365.333" y="304.000" font-size="28" fill="#687385" text-anchor="start">w</text>
+<text x="461.86600000000004" y="304.000" font-size="28" fill="#687385" text-anchor="end">ц</text>
+<text x="413.59950000000003" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">✓</text><text x="413.59950000000003" y="262.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">↑</text></g>
+<g id="key-12-1-477" data-scancode="12">
+<rect x="477.867" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="485.867" y="304.000" font-size="28" fill="#687385" text-anchor="start">e</text>
+<text x="582.4" y="304.000" font-size="28" fill="#687385" text-anchor="end">у</text>
+<text x="534.1335" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">€</text><text x="534.1335" y="262.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">£</text></g>
+<g id="key-13-1-598" data-scancode="13">
+<rect x="598.400" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="606.4" y="304.000" font-size="28" fill="#687385" text-anchor="start">r</text>
+<text x="702.933" y="304.000" font-size="28" fill="#687385" text-anchor="end">к</text>
+<text x="654.6664999999999" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">®</text><g transform="translate(654.6664999999999 262.0)" data-shift="1" data-diacritic="U+030A" aria-label="◌̊"><title>◌̊</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><circle cx="0" cy="-25.5" r="2.7" fill="none" stroke="#C63248" stroke-width="1.5" /></g></g>
+<g id="key-14-1-718" data-scancode="14">
+<rect x="718.933" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="726.933" y="304.000" font-size="28" fill="#687385" text-anchor="start">t</text>
+<text x="823.466" y="304.000" font-size="28" fill="#687385" text-anchor="end">е</text>
+<text x="775.1995" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">™</text></g>
+<g id="key-15-1-839" data-scancode="15">
+<rect x="839.467" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="847.467" y="304.000" font-size="28" fill="#687385" text-anchor="start">y</text>
+<text x="944.0" y="304.000" font-size="28" fill="#687385" text-anchor="end">н</text>
+<text x="895.7334999999999" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">ѣ</text><text x="895.7334999999999" y="262.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">Ѣ</text></g>
+<g id="key-16-1-959" data-scancode="16">
+<rect x="960.000" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="968.0" y="304.000" font-size="28" fill="#687385" text-anchor="start">u</text>
+<text x="1064.533" y="304.000" font-size="28" fill="#687385" text-anchor="end">г</text>
+<text x="1016.2665" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">ґ</text><text x="1016.2665" y="262.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">Ґ</text></g>
+<g id="key-17-1-1080" data-scancode="17">
+<rect x="1080.533" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1088.533" y="304.000" font-size="28" fill="#687385" text-anchor="start">i</text>
+<text x="1185.0659999999998" y="304.000" font-size="28" fill="#687385" text-anchor="end">ш</text>
+<text x="1136.7994999999999" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">і</text><text x="1136.7994999999999" y="262.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">І</text></g>
+<g id="key-18-1-1201" data-scancode="18">
+<rect x="1201.067" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1209.067" y="304.000" font-size="28" fill="#687385" text-anchor="start">o</text>
+<text x="1305.6" y="304.000" font-size="28" fill="#687385" text-anchor="end">щ</text>
+<text x="1257.3335" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">ў</text><text x="1257.3335" y="262.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">Ў</text></g>
+<g id="key-19-1-1321" data-scancode="19">
+<rect x="1321.600" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1329.6" y="304.000" font-size="28" fill="#687385" text-anchor="start">p</text>
+<text x="1426.1329999999998" y="304.000" font-size="28" fill="#687385" text-anchor="end">з</text>
+<text x="1377.8664999999999" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">′</text><text x="1377.8664999999999" y="262.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">″</text></g>
+<g id="key-1a-1-1442" data-scancode="1a">
+<rect x="1442.133" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1454.133" y="304.000" font-size="21" fill="#687385" text-anchor="start">[</text>
+<text x="1546.666" y="304.000" font-size="28" fill="#687385" text-anchor="end">х</text>
+<text x="1454.133" y="255.000" font-size="18" fill="#687385" text-anchor="start">{</text>
+</g>
+<g id="key-1b-1-1562" data-scancode="1b">
+<rect x="1562.667" y="228.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1574.667" y="304.000" font-size="21" fill="#687385" text-anchor="start">]</text>
+<text x="1667.1999999999998" y="304.000" font-size="28" fill="#687385" text-anchor="end">ъ</text>
+<text x="1574.667" y="255.000" font-size="18" fill="#687385" text-anchor="start">}</text>
+<text x="1618.9334999999999" y="302.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">ї</text><text x="1618.9334999999999" y="262.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">Ї</text></g>
+<g id="key-2b-1-1683" data-scancode="2b">
+<rect x="1592.8" y="328.0" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1649.0665" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">|</text><g transform="translate(1649.0665 362.0)" data-shift="1" data-diacritic="U+0301" aria-label="◌́"><title>◌́</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><path d="M 0 -22 L 6 -28" fill="none" stroke="#C63248" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g><text x="1604.8" y="404.0" font-size="28" fill="#687385" text-anchor="start" data-layout="en" data-base-shift="0">\</text><text x="1604.8" y="355.0" font-size="22" fill="#687385" text-anchor="start" data-layout="en" data-base-shift="1">|</text><text x="1693.3329999999999" y="404.0" font-size="28" fill="#687385" text-anchor="end" data-layout="ru" data-base-shift="0">\</text><text x="1693.3329999999999" y="355.0" font-size="22" fill="#687385" text-anchor="end" data-layout="ru" data-base-shift="1">/</text></g>
+<g id="key-CapsLock-2-56" data-scancode="">
+<rect x="56.000" y="328.000" width="202.933" height="92.000" rx="10" fill="#E7F4F1" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="157.467" y="383.000" font-size="22" fill="#087D70" text-anchor="middle" style="font-weight:600">CapsLock</text>
+</g>
+<g id="key-1e-2-266" data-scancode="1e">
+<rect x="266.933" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="274.933" y="404.000" font-size="28" fill="#687385" text-anchor="start">a</text>
+<text x="371.466" y="404.000" font-size="28" fill="#687385" text-anchor="end">ф</text>
+<text x="323.1995" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">≈</text><text x="323.1995" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">←</text></g>
+<g id="key-1f-2-387" data-scancode="1f">
+<rect x="387.467" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="395.467" y="404.000" font-size="28" fill="#687385" text-anchor="start">s</text>
+<text x="492.0" y="404.000" font-size="28" fill="#687385" text-anchor="end">ы</text>
+<text x="443.7335" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Segoe UI&quot;,&quot;Segoe UI Symbol&quot;,sans-serif">☺️</text><text x="443.7335" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">↓</text></g>
+<g id="key-20-2-508" data-scancode="20">
+<rect x="508.000" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="516.0" y="404.000" font-size="28" fill="#687385" text-anchor="start">d</text>
+<text x="612.533" y="404.000" font-size="28" fill="#687385" text-anchor="end">в</text>
+<text x="564.2665" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">⌀</text><text x="564.2665" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">→</text></g>
+<g id="key-21-2-628" data-scancode="21">
+<rect x="628.533" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="636.533" y="404.000" font-size="28" fill="#687385" text-anchor="start">f</text>
+<text x="733.066" y="404.000" font-size="28" fill="#687385" text-anchor="end">а</text>
+<text x="684.7995" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">Br</text></g>
+<g id="key-22-2-749" data-scancode="22">
+<rect x="749.067" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="757.067" y="404.000" font-size="28" fill="#687385" text-anchor="start">g</text>
+<text x="853.6" y="404.000" font-size="28" fill="#687385" text-anchor="end">п</text>
+<text x="805.3335" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">₴</text><text x="805.3335" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">π</text></g>
+<g id="key-23-2-869" data-scancode="23">
+<rect x="869.600" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="877.6" y="404.000" font-size="28" fill="#687385" text-anchor="start">h</text>
+<text x="974.133" y="404.000" font-size="28" fill="#687385" text-anchor="end">р</text>
+<text x="925.8665" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">₽</text><g transform="translate(925.8665 362.0)" data-shift="1" data-diacritic="U+030B" aria-label="◌̋"><title>◌̋</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><path d="M -3 -22 L 1 -28 M 3 -22 L 7 -28" fill="none" stroke="#C63248" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<g id="key-24-2-990" data-scancode="24">
+<rect x="990.133" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="998.133" y="404.000" font-size="28" fill="#687385" text-anchor="start">j</text>
+<text x="1094.666" y="404.000" font-size="28" fill="#687385" text-anchor="end">о</text>
+<text x="1046.3995" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">„</text></g>
+<g id="key-25-2-1110" data-scancode="25">
+<rect x="1110.667" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1118.667" y="404.000" font-size="28" fill="#687385" text-anchor="start">k</text>
+<text x="1215.1999999999998" y="404.000" font-size="28" fill="#687385" text-anchor="end">л</text>
+<text x="1166.9334999999999" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">“</text><text x="1166.9334999999999" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">‘</text></g>
+<g id="key-26-2-1231" data-scancode="26">
+<rect x="1231.200" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1239.2" y="404.000" font-size="28" fill="#687385" text-anchor="start">l</text>
+<text x="1335.733" y="404.000" font-size="28" fill="#687385" text-anchor="end">д</text>
+<text x="1287.4665" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">”</text><text x="1287.4665" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">’</text></g>
+<g id="key-27-2-1351" data-scancode="27">
+<rect x="1351.733" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1363.733" y="404.000" font-size="21" fill="#687385" text-anchor="start">;</text>
+<text x="1456.2659999999998" y="404.000" font-size="28" fill="#687385" text-anchor="end">ж</text>
+<text x="1363.733" y="355.000" font-size="18" fill="#687385" text-anchor="start">:</text>
+<text x="1407.9995" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">ʼ</text><g transform="translate(1407.9995 362.0)" data-shift="1" data-diacritic="U+0308" aria-label="◌̈"><title>◌̈</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><circle cx="-3.5" cy="-25" r="1.5" fill="#C63248" /><circle cx="3.5" cy="-25" r="1.5" fill="#C63248" /></g></g>
+<g id="key-28-2-1472" data-scancode="28">
+<rect x="1472.267" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1484.267" y="404.000" font-size="21" fill="#687385" text-anchor="start" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">'</text>
+<text x="1576.8" y="404.000" font-size="28" fill="#687385" text-anchor="end">э</text>
+<text x="1484.267" y="355.000" font-size="18" fill="#687385" text-anchor="start" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">"</text>
+<text x="1528.5335" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">є</text><text x="1528.5335" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">Є</text></g>
+<g id="key-Enter-2-1592" data-scancode="">
+<path d="M1693 228 H1854 Q1864 228 1864 238 V410 Q1864 420 1854 420 H1723 Q1713 420 1713 410 V320 H1693 Q1683 320 1683 310 V238 Q1683 228 1693 228 Z" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" /><text x="1788" y="334" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Enter</text>
+</g>
+<g id="key-Shift-3-56" data-scancode="">
+<rect x="56.000" y="428.000" width="142.667" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="127.333" y="483.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Shift</text>
+</g>
+<g id="key-2c-3-327" data-scancode="2c">
+<rect x="327.200" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="335.2" y="504.000" font-size="28" fill="#687385" text-anchor="start">z</text>
+<text x="431.733" y="504.000" font-size="28" fill="#687385" text-anchor="end">я</text>
+<g transform="translate(383.4665 462.0)" data-shift="1" data-diacritic="U+0327" aria-label="◌̧"><title>◌̧</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><path d="M 1 0 L -1 2 Q 5 2 2 5 Q 0 7 -3 5" fill="none" stroke="#C63248" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<g id="key-2d-3-447" data-scancode="2d">
+<rect x="447.733" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="455.733" y="504.000" font-size="28" fill="#687385" text-anchor="start">x</text>
+<text x="552.266" y="504.000" font-size="28" fill="#687385" text-anchor="end">ч</text>
+<text x="503.9995" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">×</text><text x="503.9995" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">·</text></g>
+<g id="key-2e-3-568" data-scancode="2e">
+<rect x="568.267" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="576.267" y="504.000" font-size="28" fill="#687385" text-anchor="start">c</text>
+<text x="672.8000000000001" y="504.000" font-size="28" fill="#687385" text-anchor="end">с</text>
+<text x="624.5335" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">©</text><text x="624.5335" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">¢</text></g>
+<g id="key-2f-3-688" data-scancode="2f">
+<rect x="688.800" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="696.8" y="504.000" font-size="28" fill="#687385" text-anchor="start">v</text>
+<text x="793.333" y="504.000" font-size="28" fill="#687385" text-anchor="end">м</text>
+<text x="745.0664999999999" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">µ</text><g transform="translate(745.0664999999999 462.0)" data-shift="1" data-diacritic="U+030C" aria-label="◌̌"><title>◌̌</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><path d="M -5 -27 L 0 -22 L 5 -27" fill="none" stroke="#C63248" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<g id="key-30-3-809" data-scancode="30">
+<rect x="809.333" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="817.333" y="504.000" font-size="28" fill="#687385" text-anchor="start">b</text>
+<text x="913.866" y="504.000" font-size="28" fill="#687385" text-anchor="end">и</text>
+<text x="848.71955" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">ß</text><text x="888.1061" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">і</text><text x="848.71955" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">ẞ</text><text x="888.1061" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">І</text></g>
+<g id="key-31-3-929" data-scancode="31">
+<rect x="929.867" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="937.867" y="504.000" font-size="28" fill="#687385" text-anchor="start">n</text>
+<text x="1034.3999999999999" y="504.000" font-size="28" fill="#687385" text-anchor="end">т</text>
+<g transform="translate(986.1334999999999 462.0)" data-shift="1" data-diacritic="U+0303" aria-label="◌̃"><title>◌̃</title><circle cx="0" cy="-10" r="9" fill="none" stroke="#C63248" stroke-width="1.3" stroke-dasharray="1.6 2.6" stroke-linecap="round" /><path d="M -6 -24 C -2 -31 2 -19 6 -26" fill="none" stroke="#C63248" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+<g id="key-32-3-1050" data-scancode="32">
+<rect x="1050.400" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1058.4" y="504.000" font-size="28" fill="#687385" text-anchor="start">m</text>
+<text x="1154.933" y="504.000" font-size="28" fill="#687385" text-anchor="end">ь</text>
+<text x="1106.6665" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">−</text><text x="1106.6665" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">♪</text></g>
+<g id="key-33-3-1170" data-scancode="33">
+<rect x="1170.933" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1182.933" y="504.000" font-size="21" fill="#687385" text-anchor="start">,</text>
+<text x="1275.466" y="504.000" font-size="28" fill="#687385" text-anchor="end">б</text>
+<text x="1182.933" y="455.000" font-size="18" fill="#687385" text-anchor="start">&lt;</text>
+<text x="1227.1995" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">«</text><text x="1227.1995" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">≤</text></g>
+<g id="key-34-3-1291" data-scancode="34">
+<rect x="1291.467" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1303.467" y="504.000" font-size="21" fill="#687385" text-anchor="start">.</text>
+<text x="1396.0" y="504.000" font-size="28" fill="#687385" text-anchor="end">ю</text>
+<text x="1303.467" y="455.000" font-size="18" fill="#687385" text-anchor="start">&gt;</text>
+<text x="1347.7335" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">»</text><text x="1347.7335" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">≥</text></g>
+<g id="key-35-3-1411" data-scancode="35">
+<rect x="1412.000" y="428.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1424.000" y="504.000" font-size="21" fill="#687385" text-anchor="start">/</text>
+<text x="1512.533" y="504.000" font-size="21" fill="#687385" text-anchor="end">.</text>
+<text x="1424.000" y="455.000" font-size="18" fill="#687385" text-anchor="start">?</text>
+<text x="1512.533" y="455.000" font-size="18" fill="#687385" text-anchor="end">,</text>
+<text x="1468.2665" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">'</text><text x="1468.2665" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol" style="font-family:&quot;Georgia&quot;,&quot;Segoe UI Symbol&quot;,serif">"</text></g>
+<g id="key-Shift-3-1532" data-scancode="">
+<rect x="1532.533" y="428.000" width="323.467" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1694.267" y="483.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Shift</text>
+</g>
+<g id="key-Ctrl-4-56" data-scancode="">
+<rect x="56.000" y="528.000" width="142.667" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="127.333" y="583.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Ctrl</text>
+</g>
+<g id="key-Win-4-206" data-scancode="">
+<rect x="206.667" y="528.000" width="142.667" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="278.000" y="583.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Win</text>
+</g>
+<g id="key-Alt-4-357" data-scancode="">
+<rect x="357.333" y="528.000" width="142.667" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="428.667" y="583.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Alt</text>
+</g>
+<g id="key-39-4-508" data-scancode="39">
+<rect x="508.000" y="528.000" width="745.333" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="528.000" y="602.000" font-size="19" fill="#687385" text-anchor="start">space</text>
+<text x="1233.333" y="602.000" font-size="19" fill="#687385" text-anchor="end">пробел</text>
+<text x="880.667" y="562.000" font-size="18" fill="#C63248" text-anchor="middle" id="space-narrow" data-codepoint="U+202F">Узкий неразрывный пробел</text>
+<text x="880.667" y="597.000" font-size="18" fill="#C63248" text-anchor="middle" id="space-nbsp" data-codepoint="U+00A0">Неразрывный пробел</text>
+</g>
+<g id="key-AltGr-4-1261" data-scancode="">
+<rect x="1261.333" y="528.000" width="142.667" height="92.000" rx="10" fill="#FBECEF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1332.667" y="583.000" font-size="22" fill="#C63248" text-anchor="middle" style="font-weight:600">AltGr</text>
+</g>
+<g id="key-Win-4-1412" data-scancode="">
+<rect x="1412.000" y="528.000" width="142.667" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1483.333" y="583.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Win</text>
+</g>
+<g id="key-Menu-4-1562" data-scancode="">
+<rect x="1562.667" y="528.000" width="142.667" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1634.000" y="583.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Menu</text>
+</g>
+<g id="key-Ctrl-4-1713" data-scancode="">
+<rect x="1713.333" y="528.000" width="142.667" height="92.000" rx="10" fill="#EDF0F4" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1784.667" y="583.000" font-size="22" fill="#687385" text-anchor="middle" style="font-weight:400">Ctrl</text>
+</g>
+<g id="key-56-3-206" data-scancode="56"><rect x="206.667" y="428" width="112.533" height="92" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" /><text x="262.9335" y="502.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol">ґ</text><text x="262.9335" y="462.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">Ґ</text><text x="218.667" y="504.0" font-size="28" fill="#687385" text-anchor="start" data-layout="en" data-base-shift="0">\</text><text x="218.667" y="455.0" font-size="22" fill="#687385" text-anchor="start" data-layout="en" data-base-shift="1">|</text><text x="307.2" y="504.0" font-size="28" fill="#687385" text-anchor="end" data-layout="ru" data-base-shift="0">\</text><text x="307.2" y="455.0" font-size="22" fill="#687385" text-anchor="end" data-layout="ru" data-base-shift="1">/</text></g></g>
+<path d="M56 653 H1864" stroke="#DEE3EA" />
+<g id="legend" inkscape:groupmode="layer" inkscape:label="Подсказки">
+<text x="56.000" y="695.000" font-size="22" fill="#C63248" text-anchor="start" style="font-weight:600">AltGr</text>
+<text x="56.000" y="726.000" font-size="19" fill="#687385" text-anchor="start">3-й слой — нижний знак</text>
+<text x="56.000" y="761.000" font-size="19" fill="#687385" text-anchor="start">4-й слой — AltGr + Shift</text>
+<text x="430.000" y="695.000" font-size="22" fill="#087D70" text-anchor="start" style="font-weight:600">CapsLock</text>
+<text x="430.000" y="726.000" font-size="19" fill="#687385" text-anchor="start">Подстрочные цифры и знаки</text>
+<text x="430.000" y="761.000" font-size="19" fill="#687385" text-anchor="start">С Shift — надстрочные</text>
+<text x="870.000" y="695.000" font-size="22" fill="#202A38" text-anchor="start" style="font-weight:600">Диакритика</text>
+<text x="870.000" y="726.000" font-size="19" fill="#687385" text-anchor="start">◌ — клавиша диакритики</text>
+<text x="870.000" y="761.000" font-size="19" fill="#687385" text-anchor="start">До буквы — один раз, после — дважды</text>
+<text x="1390.000" y="695.000" font-size="22" fill="#202A38" text-anchor="start" style="font-weight:600">Цифровой блок</text>
+<text x="1390.000" y="726.000" font-size="19" fill="#687385" text-anchor="start">Точка · с AltGr — запятая</text>
+<rect x="1757.000" y="678.000" width="99.000" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
+<text x="1773.000" y="751.000" font-size="24" fill="#687385" text-anchor="start">.</text>
+<text x="1807.000" y="746.000" font-size="34" fill="#C63248" text-anchor="middle">,</text>
+</g></svg>
