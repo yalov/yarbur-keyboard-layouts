@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1840" height="820" viewBox="40 0 1840 820" role="img" aria-labelledby="title desc">
-<title id="title">ЯРБУР 3.0 — схема русской и английской раскладок</title>
-<desc id="desc">ЯРБУР 3.0. Красный: 3-й и 4-й слои. Бирюзовый: CapsLock.</desc>
+<title id="title">ЯРБУР 3.1 — схема русской и английской раскладок</title>
+<desc id="desc">ЯРБУР 3.1. Красный: 3-й и 4-й слои. Бирюзовый: CapsLock.</desc>
 <style>text{font-family:"DejaVu Sans","Segoe UI Symbol",sans-serif;font-weight:400} .symbol{font-family:"DejaVu Sans","Segoe UI Symbol",sans-serif}</style>
 <rect id="background" width="1920" height="820" fill="#F7F8FA" />
 <g id="heading" inkscape:groupmode="layer" inkscape:label="Заголовок">
 <text x="56.000" y="59.000" font-size="36" fill="#202A38" text-anchor="start" style="font-weight:600">ЯРБУР</text>
 <rect x="207.000" y="29.000" width="62.000" height="35.000" rx="8" fill="#EDF0F4" />
-<text x="238.000" y="54.000" font-size="21" fill="#202A38" text-anchor="middle" style="font-weight:600">3.0</text>
+<text x="238.000" y="54.000" font-size="21" fill="#202A38" text-anchor="middle" style="font-weight:600">3.1</text>
 <text x="56.000" y="94.000" font-size="20" fill="#768295" text-anchor="start">Русская + английская</text>
 <text x="1864.000" y="57.000" font-size="16" fill="#768295" text-anchor="end" style="font-weight:600">СЛЕВА — EN  /  СПРАВА — RU</text>
 <text x="1864.000" y="88.000" font-size="19" fill="#687385" text-anchor="end">Верхний знак — с Shift, нижний — без Shift</text>
@@ -207,7 +207,7 @@
 <rect x="387.467" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
 <text x="395.467" y="404.000" font-size="28" fill="#687385" text-anchor="start">s</text>
 <text x="492.0" y="404.000" font-size="28" fill="#687385" text-anchor="end">ы</text>
-<text x="443.7335" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Segoe UI&quot;,&quot;Segoe UI Symbol&quot;,sans-serif">☺️</text><text x="443.7335" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">↓</text></g>
+<text x="443.7335" y="402.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="0" class="symbol" style="font-family:&quot;Segoe UI&quot;,&quot;Segoe UI Symbol&quot;,sans-serif">😊</text><text x="443.7335" y="362.0" font-size="30" fill="#C63248" text-anchor="middle" data-shift="1" class="symbol">↓</text></g>
 <g id="key-20-2-508" data-scancode="20">
 <rect x="508.000" y="328.000" width="112.533" height="92.000" rx="10" fill="#FFFFFF" stroke="#DEE3EA" stroke-width="1.2" />
 <text x="516.0" y="404.000" font-size="28" fill="#687385" text-anchor="start">d</text>

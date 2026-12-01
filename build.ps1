@@ -107,6 +107,10 @@ function Get-BuildTools {
     return @{ Msklc = $Msklc; Sfx = $Sfx; SevenZip = $SevenZip }
 }
 
+function Get-KlcVersion([string]$text) {
+    if ($text -match '(?m)^VERSION[ \t]+(\d+\.\d+)[ \t]*(?://[^\r\n]*)?\r?$') { return $Matches[1] }
+}
+
 # Use MSKLC's own MSI and setup.exe generator under .NET Framework.
 # This function packages files only; it never installs a keyboard layout.
 function New-LayoutPackage {
@@ -119,6 +123,7 @@ function New-LayoutPackage {
     }
     if ($text -notmatch '(?m)^KBD\s+(\w{1,8})\s+"([^"]+)"') { throw 'Invalid KBD header' }
     $name = $Matches[1]; $description = $Matches[2]
+    $layoutVersion = Get-KlcVersion $text
     $assembly = [Reflection.Assembly]::LoadFile("$Msklc\MSKLC.exe")
     $flags = [Reflection.BindingFlags]'Public,NonPublic,Static,Instance'
     $keyboardType = $assembly.GetType('Microsoft.Globalization.Tools.KeyboardLayoutCreator.Keyboard')
@@ -144,6 +149,9 @@ function New-LayoutPackage {
                 $statement = $database.OpenView($sql)
                 $statement.Execute()
                 $statement.Close()
+            }
+            if ($layoutVersion) {
+                Execute "UPDATE Property SET Value = '$layoutVersion.0' WHERE Property = 'ProductVersion'"
             }
             $view = $database.OpenView("SELECT Component FROM Component WHERE Directory_ = 'SYSTEMFOLDERIA64'")
             $view.Execute()
@@ -209,6 +217,8 @@ $work = Join-Path $OutDir ('work-' + [Guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory $work | Out-Null
 $host32 = "$env:WINDIR\SysWOW64\WindowsPowerShell\v1.0\powershell.exe"
 if (!(Test-Path -LiteralPath $host32)) { $host32 = "$env:WINDIR\System32\WindowsPowerShell\v1.0\powershell.exe" }
+$bundleNames = 'Install-Yarbur-En.exe', 'Install-Yarbur-Ru.exe'
+$bundleVersions = @{}
 
 foreach ($source in $Klc) {
     # The KBD header supplies the DLL name; the original KLC stays unchanged.
@@ -245,7 +255,7 @@ foreach ($source in $Klc) {
         '^YarRu\d+$' { 'Install-Yarbur-Ru.exe'; break }
         default { "Install-$name.exe" }
     }
-    $output = Join-Path $OutDir $outputName
+    $output = Join-Path $work $outputName
     # SFX header + UTF-8 launch configuration + archive = standalone installer.
     # At launch, 7-Zip extracts to a temporary directory and runs setup.exe.
     $config = ";!@Install@!UTF-8!`nTitle=`"$name`"`nRunProgram=`"setup.exe`"`n;!@InstallEnd@!`n"
@@ -257,5 +267,24 @@ foreach ($source in $Klc) {
     } finally { $stream.Dispose() }
     & $SevenZip t $output | Out-Null
     if ($LASTEXITCODE -ne 0) { throw "Archive verification failed: $output" }
-    Write-Host "Created $output"
+    Copy-Item -LiteralPath $output -Destination $OutDir -Force
+    Write-Host "Created $(Join-Path $OutDir $outputName)"
+    if ($outputName -in $bundleNames) { $bundleVersions[$outputName] = Get-KlcVersion $content }
+}
+
+if ($bundleVersions.Count -eq $bundleNames.Count) {
+    $version = $bundleVersions[$bundleNames[0]]
+    if (!$version -or $version -ne $bundleVersions[$bundleNames[1]]) {
+        throw 'The two Yarbur layouts must have the same KLC VERSION to create the release ZIP.'
+    }
+    $zipName = "Yarbur_v$version.zip"
+    $zip = Join-Path $work $zipName
+    $installers = foreach ($fileName in $bundleNames) { Join-Path $work $fileName }
+    & $SevenZip a -tzip $zip @installers | Out-Null
+    if ($LASTEXITCODE -ne 0) { throw "Could not create release ZIP: $zip" }
+    & $SevenZip t $zip | Out-Null
+    if ($LASTEXITCODE -ne 0) { throw "Release ZIP verification failed: $zip" }
+    $destination = Join-Path $OutDir $zipName
+    Move-Item -LiteralPath $zip -Destination $destination -Force
+    Write-Host "Created $destination"
 }
